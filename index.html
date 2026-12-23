@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090e19">
+  <title>Balamurugan P M · Software Developer</title>
+  <meta name="description" content="Explore Balamurugan P M’s web apps, Python projects and earlier Telegram bots in an interactive 3D portfolio.">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="type/space-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="portfolio.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="resetIcon" viewBox="0 0 24 24"><path d="M4 11a8.3 8.3 0 1 1 1 6M4 4v7h7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="spinIcon" viewBox="0 0 24 24"><path d="M9 7c-4 1-7 2.5-7 5 0 3 4 5 10 5s10-2 10-5c0-2.5-3-4-7-5M8 13l4 4-4 4M12 3v8"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14" stroke-width="3"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8Z"/></symbol>
+  </defs></svg>
+  <div id="stars" aria-hidden="true"></div>
+  <div class="layout">
+    <header>
+      <a class="brand" href="#home"><img src="mark.svg" width="42" height="42" alt="">Balamurugan P M</a>
+      <nav aria-label="Profile">
+        <button data-dialog="tools">Toolkit</button>
+        <a class="gh" href="https://github.com/balamuruganpm">GitHub <svg><use href="#external"/></svg></a>
+        <button class="outline" data-dialog="contact">Contact <svg><use href="#external"/></svg></button>
+        <button id="motion" class="circle" title="Pause motion" aria-label="Pause motion"><svg><use href="#pause"/></svg></button>
+      </nav>
+    </header>
+    <main>
+      <section class="story" aria-live="polite" aria-atomic="true">
+        <div class="eyebrow" id="category">Software Developer</div>
+        <h1 id="title">Hi, I’m Bala<span>.</span></h1>
+        <p id="description">I build web apps and Python tools in Tamil Nadu, India. My projects range from voice-enabled chat to Telegram bots.</p>
+        <div id="tags" hidden></div>
+        <div class="actions">
+          <a id="primary" class="solid" href="#rbac"><span>Explore projects</span><svg><use href="#arrow"/></svg></a>
+          <a id="secondary" href="https://github.com/balamuruganpm?tab=repositories"><span>Repositories</span><svg><use href="#external"/></svg></a>
+        </div>
+      </section>
+      <section class="stage" aria-label="Interactive model">
+        <div class="world">
+          <div class="glow"></div>
+          <div class="orbit"><i></i><i></i></div>
+          <div class="orbit outer"><i></i></div>
+          <div class="orbit crossing"><i></i></div>
+          <div id="model">
+            <img id="poster" alt="A floating astronaut with a code badge" src="objects/bot.webp" fetchpriority="high">
+            <canvas id="mesh" width="512" height="512" tabindex="0" role="button" aria-label="3D astronaut. Drag or use the arrow keys to rotate. Press Enter to wave."></canvas>
+          </div>
+        </div>
+        <div class="panel">
+          <div id="hint" role="status">Loading 3D model…</div>
+          <div class="controls">
+            <button id="spin" aria-pressed="false" disabled><svg><use href="#spinIcon"/></svg>Spin</button>
+            <button id="split" aria-pressed="false" disabled><svg><use href="#expand"/></svg><span>Explode</span></button>
+            <button id="reset" aria-label="Reset view" title="Reset view" disabled><svg><use href="#resetIcon"/></svg></button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="ruler">
+        <span>Scenes</span><span class="rule"></span>
+        <span id="count">01 / 05</span>
+        <button id="prev" aria-label="Previous scene"><svg><use href="#arrow"/></svg></button>
+        <button id="next" aria-label="Next scene"><svg><use href="#arrow"/></svg></button>
+      </div>
+      <nav class="dock" aria-label="Scenes">
+        <a href="#home" aria-current="page"><img src="objects/bot.webp" alt=""><span>Home</span></a>
+        <a href="#rbac"><img src="objects/key.webp" alt=""><span>RBAC UI</span></a>
+        <a href="#vocalease"><img src="objects/voice.webp" alt=""><span>VocalEase</span></a>
+        <a href="#basket"><img src="objects/chart.webp" alt=""><span>Market Basket</span></a>
+        <a href="#selfie"><img src="objects/sat.webp" alt=""><span>@Selfie-bd</span></a>
+      </nav>
+    </footer>
+    <noscript><p>Enable JavaScript to rotate the models. <a href="https://github.com/balamuruganpm">Browse my projects on GitHub.</a></p></noscript>
+  </div>
+  <dialog id="tools" aria-labelledby="tools-heading">
+    <form method="dialog"><button class="circle" aria-label="Close"><svg><use href="#close"/></svg></button></form>
+    <h2 id="tools-heading">My toolkit<span>.</span></h2>
+    <dl>
+      <dt>Interfaces</dt><dd>HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap</dd>
+      <dt>Servers &amp; data</dt><dd>PHP, Node.js, Socket.IO, MySQL, Python</dd>
+      <dt>Design &amp; delivery</dt><dd>Figma, Canva, Git, GitHub Pages, Netlify</dd>
+    </dl>
+  </dialog>
+  <dialog id="contact" aria-labelledby="contact-heading">
+    <form method="dialog"><button class="circle" aria-label="Close"><svg><use href="#close"/></svg></button></form>
+    <h2 id="contact-heading">Get in touch<span>.</span></h2>
+    <a href="mailto:balamuruganedsty@gmail.com">balamuruganedsty@gmail.com <svg><use href="#external"/></svg></a>
+    <a href="https://www.linkedin.com/in/balamurugan-p-m">LinkedIn <svg><use href="#external"/></svg></a>
+    <a href="https://instagram.com/balaselfie_bd">Instagram <svg><use href="#external"/></svg></a>
+    <a href="https://github.com/balamuruganpm">GitHub <svg><use href="#external"/></svg></a>
+  </dialog>
+</body>
+</html>
