@@ -169,9 +169,11 @@ async function select(){
   const version=++generation
   current=Math.max(0,scenes.findIndex(s=>s.id===location.hash.slice(1)))
   const scene=scenes[current]
+  const parts=location.hash==="#parts"
   model=null
   reset()
-  split=0
+  setExplode(parts)
+  split=+parts
   time=0
   document.documentElement.style.setProperty('--accent',scene.color)
   document.title=(current?scene.title+' · ':'')+'Balamurugan P M · Software Developer'

@@ -33,7 +33,7 @@ main{display:grid;grid-template-columns:49% 51%;align-items:center;flex:1;paddin
 .eyebrow{color:var(--accent);display:flex;align-items:center;gap:13px;font-size:clamp(12px,1vw,15px)}
 .eyebrow:before{content:"";display:block;background:currentColor;width:31px;height:2px}
 h1,h2,p{margin:0}
-h1,h2{font-weight:700;letter-spacing:-.075em;line-height:1.01;text-wrap:balance}
+h1,h2{font-weight:700;letter-spacing:-.059em;line-height:1.01;text-wrap:balance}
 h1{font-size:clamp(60px,7.4vw,118px);margin:24px 0}
 h1.long{font-size:clamp(52px,6.1vw,98px);max-width:10em}
 h1 span,h2 span{color:var(--accent)}
@@ -115,3 +115,14 @@ dialog a{padding:18px 0;display:flex;justify-content:space-between;border-top:1p
 }
 @media(max-width:365px){.brand{font-size:14px}header nav{gap:8px}.actions{gap:12px;font-size:13px}.solid{padding:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(min-width:1061px) and (max-height:760px){
+ header{padding:17px 0}
+ .world{min-width:0;width:min(94%,54svh)}
+ footer{padding-bottom:18px}
+ .dock img{max-width:64px}
+ main{padding-bottom:9px}
+ .ruler{margin-bottom:10px}
+ h1{font-size:min(7vw,14.5svh);margin:20px 0}
+ h1.long{font-size:min(5.6vw,10.5svh)}
+ .story p{font-size:min(1.48vw,20px)}
+}

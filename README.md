@@ -1,59 +1,46 @@
-<img src="./assets/header.svg" alt="Hi, I'm Balamurugan P M — Software Developer." width="100%">
+<a href="https://balamuruganpm.github.io/balamuruganpm/"><img src="./orbit/hello.svg" width="100%" alt="Hi, I’m Balamurugan P M, a Software Developer. Open my interactive 3D portfolio."></a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/balamurugan-p-m"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-273552?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://instagram.com/balaselfie_bd"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-443354?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://github.com/balamuruganpm?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-21443C?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://balamuruganpm.github.io/balamuruganpm/"><b>Open the 3D portfolio ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/balamuruganpm?tab=repositories">Repositories</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/balamurugan-p-m">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:balamuruganedsty@gmail.com">Email</a>
 </p>
 
-I’m a **Software Developer** based in Tamil Nadu, India. I build websites and web applications with JavaScript, React and PHP. My earlier Python bots live on my other GitHub profile, [@Selfie-bd](https://github.com/Selfie-bd).
-
-## Projects and earlier work
-
-<a href="https://github.com/balamuruganpm/rbac-ui"><img src="./assets/rbac.svg" width="49%" alt="RBAC UI — React and Tailwind CSS"></a>
-<a href="https://github.com/balamuruganpm/vocalease"><img src="./assets/vocal.svg" width="49%" alt="VocalEase — React, Node.js and Socket.IO"></a>
-<a href="https://github.com/balamuruganpm/Market_Basket_Analysis"><img src="./assets/market.svg" width="49%" alt="Market Basket Analysis — Python and association rules"></a>
-<a href="https://github.com/Selfie-bd"><img src="./assets/selfie-bd.svg" width="49%" alt="Visit my other GitHub profile, @Selfie-bd, for earlier Python bot projects"></a>
+I’m **Bala**, a software developer based in Tamil Nadu, India. I build web apps with React and PHP. My earlier Python bots live on my other GitHub profile, [@Selfie-bd](https://github.com/Selfie-bd).
 
 <details>
-<summary><strong>Explore RBAC UI</strong></summary>
+<summary><b>See the astronaut in seven parts</b></summary>
+<br>
+<a href="https://balamuruganpm.github.io/balamuruganpm/#parts"><img width="100%" src="./orbit/parts.svg" alt="An exploded view of the astronaut. Open it in 3D and select Assemble to put it back together."></a>
+</details>
 
-A React interface for managing users, roles and permissions. Includes a responsive dashboard and user-management views.
+## Explore my projects
 
-[Source code](https://github.com/balamuruganpm/rbac-ui) · [Live demo](https://bala-rbac-ui.netlify.app/)
+Choose a model to open its 3D scene. Drag to rotate it, tap to see it move, or select **Explode** to look inside.
+
+<p align="center">
+  <a href="https://balamuruganpm.github.io/balamuruganpm/#rbac"><img src="./orbit/rbac.svg" width="49%" alt="RBAC UI — open the 3D padlock"></a>
+  <a href="https://balamuruganpm.github.io/balamuruganpm/#vocalease"><img src="./orbit/vocalease.svg" width="49%" alt="VocalEase — open the 3D microphone"></a>
+  <br>
+  <a href="https://balamuruganpm.github.io/balamuruganpm/#basket"><img src="./orbit/basket.svg" width="49%" alt="Market Basket Analysis — open the 3D shopping basket"></a>
+  <a href="https://balamuruganpm.github.io/balamuruganpm/#selfie"><img src="./orbit/selfie.svg" width="49%" alt="My earlier Telegram bots on @Selfie-bd — open the 3D satellite"></a>
+</p>
+
+### Code and demos
+
+- [**RBAC UI**](https://github.com/balamuruganpm/rbac-ui) lets you assign roles and manage permissions in a React dashboard. [Try the demo ↗](https://bala-rbac-ui.netlify.app/)
+- [**VocalEase**](https://github.com/balamuruganpm/vocalease) turns speech into chat messages and reads replies aloud.
+- [**Market Basket Analysis**](https://github.com/balamuruganpm/Market_Basket_Analysis) uses Python to find products people often buy together.
+- [**@Selfie-bd**](https://github.com/Selfie-bd) is where I worked on Telegram bots for renaming files, sharing links and managing groups.
+
+<details>
+<summary><b>My toolkit</b></summary>
+
+- **Interfaces** · HTML, CSS, JavaScript, React, Tailwind CSS and Bootstrap
+- **Servers and data** · PHP, Node.js, Socket.IO, MySQL and Python
+- **Design and delivery** · Figma, Canva, Git, Netlify and GitHub Pages
 
 </details>
 
-<details>
-<summary><strong>Explore VocalEase</strong></summary>
-
-An accessible communication application exploring real-time messaging, inclusive interfaces and speech-to-text or text-to-speech features.
-
-[Source code](https://github.com/balamuruganpm/vocalease)
-
-</details>
-
-<details>
-<summary><strong>Explore Market Basket Analysis</strong></summary>
-
-A Python project that explores product associations in transaction data to understand purchasing patterns.
-
-[Source code](https://github.com/balamuruganpm/Market_Basket_Analysis)
-
-</details>
-
-[Browse my repositories](https://github.com/balamuruganpm?tab=repositories) · [View my earlier projects](https://github.com/Selfie-bd?tab=repositories)
-
-## My technology stack
-
-<img src="./assets/stack.svg" alt="HTML, CSS, JavaScript, React, Python, PHP, MySQL and Figma." width="100%">
-
-I also use Bootstrap, Canva, Netlify, GitHub Pages and Git.
-
-## GitHub activity
-
-[My contribution calendar](https://github.com/balamuruganpm#year-list-container) · [2022 contributions on @Selfie-bd](https://github.com/Selfie-bd?tab=overview&from=2022-12-01&to=2022-12-31#year-list-container)
-
-## Connect with me
-
-[LinkedIn](https://www.linkedin.com/in/balamurugan-p-m) · [Instagram](https://instagram.com/balaselfie_bd) · [Email](mailto:balamuruganedsty@gmail.com)
+[My contributions](https://github.com/balamuruganpm#year-list-container) · [My 2022 activity on @Selfie-bd](https://github.com/Selfie-bd?tab=overview&from=2022-12-01&to=2022-12-31#year-list-container) · [Instagram](https://instagram.com/balaselfie_bd)
