@@ -1,55 +1,71 @@
-# Hai! <img width="30" src="https://user-images.githubusercontent.com/74038190/235223599-0eadbd7c-c916-4f24-af9d-9242730e6172.gif"/>
+<img src="./assets/header.svg" alt="Hi, I'm Balamurugan P M — Web Development, UI/UX Design and Python Development." width="100%">
 
-**`MY SELF` > Balamurugan P M**
+<p align="center">
+  <a href="https://www.linkedin.com/in/balamurugan-p-m"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-273552?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://instagram.com/balaselfie_bd"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-443354?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://github.com/balamuruganpm?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-21443C?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
-**`Skills` > Web Design % Development | UI/UX Design | Python Development <img width="30" src="https://user-images.githubusercontent.com/74038190/219925466-75d83a1e-cb88-4e7b-9c11-6678ce27029f.jpg"/>**
+I'm **Balamurugan P M**, a developer and designer from India. I enjoy creating web applications, working on interfaces and exploring how code can solve everyday problems.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
+- Building responsive websites and web apps
+- Exploring UI/UX, accessibility and automation
+- Experimenting with Python and data analysis
 
-**My Another Github Profile**
-> **[@Selfie-BD](https://github.com/selfie-bd)**
-<hr>
+## Selected projects
 
-## SOCIAL LINK
+<a href="https://github.com/balamuruganpm/rbac-ui"><img src="./assets/rbac.svg" width="49%" alt="RBAC UI — React and Tailwind CSS"></a>
+<a href="https://github.com/balamuruganpm/vocalease"><img src="./assets/vocal.svg" width="49%" alt="VocalEase — React, Node.js and Socket.IO"></a>
+<a href="https://github.com/balamuruganpm/Market_Basket_Analysis"><img src="./assets/market.svg" width="49%" alt="Market Basket Analysis — Python and association rules"></a>
 
-<img align="left" width="30" src="https://user-images.githubusercontent.com/74038190/235294013-a33e5c43-a01c-43f6-b44d-a406d8b4ab75.gif"/>[Instagram](https://instagram.com/balaselfie_bd)
+<details>
+<summary><strong>Explore RBAC UI</strong></summary>
 
-<img align="left" width="30" src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif"/>[LinkedIn](https://www.linkedin.com/in/balamurugan-p-m)
+A React interface for managing users, roles and permissions. Includes a responsive dashboard and user-management views.
 
-<img align="left" width="30" src="https://user-images.githubusercontent.com/74038190/235294019-40007353-6219-4ec5-b661-b3c35136dd0b.gif"/>[Whatsapp](https://wa.me/+919677804820)
+[Source code](https://github.com/balamuruganpm/rbac-ui) · [Live demo](https://bala-rbac-ui.netlify.app/)
 
-<img align="left" width="30" src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png"/>[Email](mailto:balamuruganedsty@gmail.com)
+</details>
 
-<img width="300" align="center" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"/>
+<details>
+<summary><strong>Explore VocalEase</strong></summary>
 
-# Language Used In Source Codes
+An accessible communication application exploring real-time messaging, inclusive interfaces and speech-to-text or text-to-speech features.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=balamuruganpm&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[Source code](https://github.com/balamuruganpm/vocalease)
 
-## Profile views counter 
+</details>
 
-![Visitor Count](https://profile-counter.glitch.me/balamuruganpm/count.svg)
+<details>
+<summary><strong>Explore Market Basket Analysis</strong></summary>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=balamuruganpm&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://github-readme-streak-stats.herokuapp.com/?user=balamuruganpm&theme=dark&hide_border=false)<br/>
+A Python project that explores product associations in transaction data to understand purchasing patterns.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=balamuruganpm&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[Source code](https://github.com/balamuruganpm/Market_Basket_Analysis)
 
-### 🔝 Top Contributed Repo
+</details>
 
-![](https://github-contributor-stats.vercel.app/api?username=balamuruganpm&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[All my projects](https://github.com/balamuruganpm?tab=repositories)
 
-<img align='center' src='https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=balamuruganpm&theme=github_dark' />
+## My technology stack
 
-<img align='center' alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=balamuruganpm&theme=github-dark" />
+<img src="./assets/stack.svg" alt="HTML, CSS, JavaScript, React, Python, PHP, MySQL and Figma." width="100%">
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
----
-[![](https://visitcount.itsvg.in/api?id=balamuruganpm&icon=0&color=0)](https://visitcount.itsvg.in)
+**Also use:** Bootstrap · Canva · Netlify · GitHub Pages · Git
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/balamuruganpm?tab=repositories"><img alt="Browse public repositories" src="https://img.shields.io/badge/Public%20repositories-View-7061ad?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/balamuruganpm#year-list-container"><img alt="View GitHub contributions" src="https://img.shields.io/badge/Contributions-Explore-327c65?style=for-the-badge&logo=github"></a>
+</p>
+
+<!-- Live cards are optional. The native profile contribution graph is also visible on GitHub. -->
+<p align="center">
+  <a href="https://github.com/balamuruganpm"><img src="https://github-readme-activity-graph.vercel.app/graph?username=balamuruganpm&bg_color=171721&color=c4a5ff&line=a6ffcf&point=ffffff&hide_border=true" width="100%" alt="GitHub activity graph"></a>
+</p>
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/balamurugan-p-m) · [Instagram](https://instagram.com/balaselfie_bd) · [Email](mailto:balamuruganedsty@gmail.com) · [Another GitHub profile](https://github.com/selfie-bd)
 
